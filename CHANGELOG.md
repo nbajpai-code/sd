@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [1.1.0] - 2026-12-25
+
+### Added
+- **LRU/LFU/FIFO Cache Eviction & EMAT Latency Simulator (`sysdesign/cache_sim.py`, #8, #11):** Exact trace simulation across LRU, LFU, and FIFO policies with hit ratio, evictions, and effective memory access time.
+- **Distributed Saga Compensation & Outbox Latency Estimator (`sysdesign/saga.py`, #9, #12):** Computes end-to-end saga success probability, rollback overhead, expected latency, and weakest step.
+
 ## [1.0.0] - 2026-12-25
 
 ### Added
